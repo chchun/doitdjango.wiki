@@ -21,8 +21,6 @@ blog 폴더아래 ,  admin.py, apps.py, model.py, tests,py,  views.py 생성됨.
     'django.contrib.messages',
 
     'django.contrib.staticfiles',
-
-**    'blog',**
-
+    **'blog',**
     **'single_pages',**
 ]`
